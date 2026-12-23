@@ -1,0 +1,19 @@
+# Render blueprint for Krikbuzz Live (free Node web service).
+# Dashboard: New -> Blueprint -> pick this repo. API: POST https://api.render.com/v1/services.
+# The free plan sleeps after 15 minutes without traffic and has an ephemeral disk,
+# so data/krikbuzz.db is re-seeded on each start.
+services:
+  - type: web
+    name: krikbuzz-live
+    runtime: node
+    plan: free
+    region: singapore
+    branch: main
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 24.22.1
+      - key: JWT_SECRET
+        generateValue: true

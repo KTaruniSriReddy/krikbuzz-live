@@ -4,6 +4,7 @@ A mobile-first, realtime cricket match centre: a ball-by-ball feed, AI commentar
 
 India vs Australia · Super Six · 6 overs a side · Wankhede Stadium, Mumbai. The demo match bowls a ball every 2.6 seconds and loops forever, so it is always live.
 
+Step-by-step tour and demo script: [WALKTHROUGH.md](WALKTHROUGH.md).
 Architecture, data model and trade-offs: [ARCHITECTURE.md](ARCHITECTURE.md).
 
 ![Krikbuzz Live desktop view](screenshots/desktop.png)
@@ -195,6 +196,7 @@ Notes:
 
 ```
 ARCHITECTURE.md   system diagram, data model and trade-offs
+WALKTHROUGH.md    guided tour, demo script, code map
 render.yaml       Render blueprint for a free Node web service
 server/
   index.js        Express routes, auth, chat/rate limit, static client, WS upgrade
